@@ -1,0 +1,1 @@
+Rconsole.log("Všetko funguje! 🚀");
